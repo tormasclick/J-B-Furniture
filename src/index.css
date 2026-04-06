@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 23% 95%;
+    --foreground: 0 0% 16%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 16%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 16%;
+
+    --primary: 27 90% 48%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 30 23% 95%;
+    --secondary-foreground: 0 0% 16%;
+
+    --muted: 30 15% 90%;
+    --muted-foreground: 0 0% 45%;
+
+    --accent: 15 60% 25%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 15% 85%;
+    --input: 30 15% 85%;
+    --ring: 27 90% 48%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    --charcoal: 0 0% 16%;
+    --beige: 30 23% 95%;
+    --brown: 15 60% 25%;
+    --orange: 27 90% 48%;
+    --warm-white: 36 33% 97%;
+  }
+
+  .dark {
+    --background: 0 0% 10%;
+    --foreground: 30 23% 95%;
+    --card: 0 0% 14%;
+    --card-foreground: 30 23% 95%;
+    --popover: 0 0% 14%;
+    --popover-foreground: 30 23% 95%;
+    --primary: 27 90% 48%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 18%;
+    --secondary-foreground: 30 23% 95%;
+    --muted: 0 0% 18%;
+    --muted-foreground: 30 10% 60%;
+    --accent: 15 60% 35%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 27 90% 48%;
+    --sidebar-background: 0 0% 10%;
+    --sidebar-foreground: 30 23% 95%;
+    --sidebar-primary: 27 90% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 15%;
+    --sidebar-accent-foreground: 30 23% 95%;
+    --sidebar-border: 0 0% 20%;
+    --sidebar-ring: 27 90% 48%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-ubuntu antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-ubuntu font-bold tracking-tight;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-accent;
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-lg hover:-translate-y-1;
+  }
+
+  .btn-whatsapp {
+    @apply bg-[hsl(142,70%,40%)] text-white hover:bg-[hsl(142,70%,35%)] transition-colors;
+  }
+
+  .btn-mpesa {
+    @apply bg-[hsl(142,76%,36%)] text-white hover:bg-[hsl(142,76%,30%)] transition-colors;
+  }
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hide scrollbar for mobile bottom bar spacing */
+.pb-mobile {
+  padding-bottom: 5rem;
+}

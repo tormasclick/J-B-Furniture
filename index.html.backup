@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <title>J&amp;B Furniture | Affordable Modern Furniture in Kenya</title>
+    <meta name="description" content="J&amp;B Furniture Kenya - Shop stylish, affordable and durable furniture. Sofas, beds, dining sets, office furniture. Pay with Mpesa. Delivery across Kenya.">
+    <meta name="keywords" content="furniture store Kenya, affordable furniture Nairobi, modern sofas Kenya, beds and dining sets Kenya" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#E8720C" />
+    <link rel="canonical" href="https://jbfurniture.co.ke/" />
+    
+    
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_KE" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FurnitureStore",
+      "name": "J&B Furniture",
+      "url": "https://jbfurniture.co.ke",
+      "description": "Stylish, affordable and durable furniture for modern Kenyan homes",
+      "address": { "@type": "PostalAddress", "addressLocality": "Nairobi", "addressCountry": "KE" },
+      "telephone": "+254700000000",
+      "priceRange": "KSh 10,000 - KSh 200,000",
+      "paymentAccepted": "Mpesa, Cash",
+      "areaServed": "Kenya"
+    }
+    </script>
+    <meta property="og:title" content="J&amp;B Furniture | Affordable Modern Furniture in Kenya">
+  <meta name="twitter:title" content="J&amp;B Furniture | Affordable Modern Furniture in Kenya">
+  <meta property="og:description" content="J&amp;B Furniture Kenya - Shop stylish, affordable and durable furniture. Sofas, beds, dining sets, office furniture. Pay with Mpesa. Delivery across Kenya.">
+  <meta name="twitter:description" content="J&amp;B Furniture Kenya - Shop stylish, affordable and durable furniture. Sofas, beds, dining sets, office furniture. Pay with Mpesa. Delivery across Kenya.">
+  <meta property="og:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/0528fc55-f571-44eb-8f85-77270184fa14/id-preview-dab030d4--70689387-dc6c-4a59-9043-9e1edcda5de0.lovable.app-1775476990666.png">
+  <meta name="twitter:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/0528fc55-f571-44eb-8f85-77270184fa14/id-preview-dab030d4--70689387-dc6c-4a59-9043-9e1edcda5de0.lovable.app-1775476990666.png">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
